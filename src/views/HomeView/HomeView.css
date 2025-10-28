@@ -1,0 +1,15 @@
+/* Styles for HomeView */
+.home-view{
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg, #fbfdff 0%, #eef8ff 100%);
+  padding:40px 16px;
+}
+.home-view h1{
+  font-size:3rem;
+  color:#0f172a;
+  letter-spacing:1px;
+  margin:0;
+}

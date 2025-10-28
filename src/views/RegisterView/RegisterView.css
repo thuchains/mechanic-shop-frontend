@@ -1,0 +1,49 @@
+/* Styles for RegisterView */
+.register-view{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 16px;
+}
+.register-card{
+  width:100%;
+  max-width:520px;
+  background:#ffffff;
+  padding:24px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(86, 13, 44, 0.02);
+}
+.register-card h2{
+  margin:0 0 12px 0;
+  font-size:1.4rem;
+  color:#0f172a;
+}
+.register-form input{
+  width:100%;
+  padding:10px 12px;
+  margin-bottom:12px;
+  border:1px solid #e6e9ef;
+  border-radius:8px;
+  font-size:1rem;
+}
+.register-form button{
+  width:100%;
+  padding:10px 12px;
+  background:rgb(143, 22, 86);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+.register-form button:disabled{
+  opacity:0.6;
+  cursor:not-allowed;
+}
+.error{
+  background:#fee2e2;
+  color:#7f1d1d;
+  padding:8px 10px;
+  border-radius:6px;
+  margin-bottom:12px;
+}

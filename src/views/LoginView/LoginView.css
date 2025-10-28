@@ -1,0 +1,47 @@
+/* Styles for LoginView */
+.login-view{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 16px;
+}
+.card{
+  width:100%;
+  max-width:420px;
+  background:#ffffff;
+  padding:24px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(16,24,40,0.04);
+}
+.login-card h2{
+  margin:0 0 12px 0;
+  font-size:1.4rem;
+  color:#0f172a;
+}
+.login-form input{
+  width:100%;
+  padding:10px 12px;
+  margin-bottom:12px;
+  border:1px solid #e6e9ef;
+  border-radius:8px;
+  font-size:1rem;
+}
+.login-form button{
+  width:100%;
+  padding:10px 12px;
+  background:rgb(143, 22, 86);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+}
+.login-form button:disabled{
+  opacity:0.6;
+}
+.error{
+  background:#fee2e2;
+  color:#7f1d1d;
+  padding:8px 10px;
+  border-radius:6px;
+  margin-bottom:12px;
+}

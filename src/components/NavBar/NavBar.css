@@ -1,0 +1,63 @@
+/* NavBar styles - scoped to the NavBar component */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:12px 20px;
+  background: linear-gradient(90deg, #ffffff 0%, #f8fafc 100%);
+  border-bottom:1px solid rgba(255, 99, 125, 0.06);
+  box-shadow: 0 2px 6px rgba(86, 13, 44, 0.02);
+}
+.navbar .brand h1{
+  font-size:1.1rem;
+  margin:0;
+  color:#f367b4;
+  letter-spacing:0.6px;
+}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.nav-links li{
+  margin:0;
+}
+.nav-links a{
+  display:inline-block;
+  padding:8px 12px;
+  color:#334155;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:600;
+}
+.nav-links a:hover{
+  background: rgba(233, 14, 182, 0.131);
+  color:rgb(143, 22, 86);
+}
+.nav-links a.active,
+.nav-links a[aria-current="page"]{
+  background:rgb(143, 22, 86);
+  color:#fff;
+}
+
+/* smaller screens: stack nav items */
+@media (max-width:600px){
+  .navbar{
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px;
+  }
+  .nav-links{
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .nav-links a{
+    padding:8px 10px;
+    font-size:0.95rem;
+  }
+}
